@@ -1,20 +1,20 @@
 # Hi, I'm Danny 👋
 
-Frontend developer focused on building modern, accessible, and scalable web applications.
+Frontend developer focused on building accessible, production-ready web applications with React and TypeScript.
 
-Currently working with **React, TypeScript, Next.js, and modern UI architecture** while continuing to grow deeper in frontend engineering.
+I have 4+ years of experience working on enterprise fintech platforms, with a strong focus on accessible UI, reusable component architecture, and real-world frontend workflows. I’m especially interested in building interfaces that are clear, polished, and reliable under real product constraints.
 
 ---
 
 ## 🌐 Portfolio
 
-Check out my portfolio:
+Explore my work here:
 
-👉 https://www.dannymckinney.dev
+👉 [dannymckinney.dev](https://www.dannymckinney.dev)
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Core Stack
 
 **Frontend**
 - React
@@ -23,47 +23,61 @@ Check out my portfolio:
 - Angular
 - JavaScript
 
-**UI / Styling**
+**UI / Accessibility**
 - Tailwind CSS
 - ShadCN
-- CSS / Responsive Design
+- Responsive UI
+- Accessibility (WCAG / ADA)
+- Semantic HTML / ARIA
 
 **Tools**
 - Git / GitHub
-- Vercel
 - REST APIs
-- Accessibility (WCAG)
+- Vercel
+- Frontend architecture / component-driven UI
 
 ---
 
 ## 🚀 Featured Projects
 
+### Accessibility Audit Tool
+A developer-focused accessibility auditing interface built to surface WCAG issues, severity breakdowns, and remediation guidance in a clear workflow.
+
+**Highlights**
+- Live accessibility scan flow
+- Severity summaries and audit result breakdowns
+- Expandable violation details and remediation guidance
+- Accessibility-first UI patterns
+
+---
+
+### GitHub Repository Explorer
+A GitHub profile and repository explorer built with React and TypeScript, showcasing API integration, pagination, persistent caching, and production-ready UI states.
+
+**Highlights**
+- GitHub REST API integration
+- Repository browsing with pagination
+- Loading, empty, and error states
+- Persistent cached search experience
+
+---
+
 ### Frontend Portfolio
-Modern frontend portfolio showcasing UI architecture, API integrations, accessibility demos, and component design.
+My personal portfolio focused on accessible UI, production-minded React development, and frontend project presentation.
 
-🔗 https://www.dannymckinney.dev
-
----
-
-### ADA Compliance Tool
-Accessibility scanning and reporting tool focused on WCAG compliance and UI auditing.
+👉 [View Portfolio](https://www.dannymckinney.dev)
 
 ---
 
-### Pet Pals
-Full-stack social platform for pet owners with profiles, posts, and interaction features.
+## 📚 What I'm Working On
+
+- Strengthening frontend fundamentals through hands-on builds
+- Expanding portfolio projects that reflect real enterprise UI patterns
+- Going deeper on accessibility, UI architecture, and production-ready React workflows
 
 ---
 
-## 📚 Currently Working On
+## 📫 Connect
 
-- Improving my frontend portfolio
-- Building more advanced React / Next.js projects
-- Deepening knowledge of UI architecture and accessibility
-
----
-
-## 📫 Connect With Me
-
-- https://www.linkedin.com/in/danny-mckinney
-- GitHub: https://github.com/dannymckinney88
+- [LinkedIn](https://www.linkedin.com/in/danny-mckinney)
+- [GitHub](https://github.com/dannymckinney88)
