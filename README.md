@@ -1,14 +1,19 @@
 # Hi, I'm Danny 👋
 
-Frontend developer focused on building accessible, production-ready web applications with React and TypeScript.
+Frontend engineer focused on building accessible, production-ready applications.
 
-I have 4+ years of experience working on enterprise fintech platforms, with a strong focus on accessible UI, reusable component architecture, and real-world frontend workflows. I’m especially interested in building interfaces that are clear, polished, and reliable under real product constraints.
+I’ve spent the last 4+ years working on enterprise fintech platforms, building data-heavy UI used by advisors and clients. A big part of that work has been making complex systems actually usable — not just functional.
+
+I’ve led accessibility efforts across large applications, resolving hundreds of WCAG issues and helping teams ship UI that holds up under real-world constraints.
+
+What I care about:
+- Clear, usable interfaces over flashy UI
+- Systems that scale (not just components that work once)
+- Fixing the right problems, not just shipping features
 
 ---
 
 ## 🌐 Portfolio
-
-Explore my work here:
 
 👉 [dannymckinney.dev](https://www.dannymckinney.dev)
 
@@ -17,63 +22,66 @@ Explore my work here:
 ## 🛠 Core Stack
 
 **Frontend**
-- React
-- TypeScript
-- Next.js
-- Angular
-- JavaScript
+- React, TypeScript, Next.js, Angular
 
 **UI / Accessibility**
-- Tailwind CSS
-- ShadCN
-- Responsive UI
-- Accessibility (WCAG / ADA)
-- Semantic HTML / ARIA
+- WCAG / ADA compliance
+- Semantic HTML, ARIA
+- Tailwind CSS, ShadCN
+- Data-heavy UI (tables, filters, workflows)
 
 **Tools**
 - Git / GitHub
 - REST APIs
 - Vercel
-- Frontend architecture / component-driven UI
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Work
 
-### Accessibility Audit Tool
-A developer-focused accessibility auditing interface built to surface WCAG issues, severity breakdowns, and remediation guidance in a clear workflow.
+### AccessOps (Accessibility Operations Dashboard)
+A remediation-first interface for managing accessibility issues at scale.
+
+Instead of showing raw scan data, it focuses on:
+- what needs to be fixed
+- what has the highest impact
+- how many issues can be resolved with a single fix
 
 **Highlights**
-- Live accessibility scan flow
-- Severity summaries and audit result breakdowns
-- Expandable violation details and remediation guidance
-- Accessibility-first UI patterns
+- Aggregation layer (fix once → resolve many)
+- Grouping by rule and page
+- Remediation-first prioritization
+- Accessibility-compliant UI across light/dark themes
+
+---
+
+### Accessibility Audit Tool
+A scanning interface for identifying and understanding WCAG violations.
+
+**Highlights**
+- Live scan workflow
+- Severity breakdowns
+- Actionable remediation guidance
+- Accessible UI patterns throughout
 
 ---
 
 ### GitHub Repository Explorer
-A GitHub profile and repository explorer built with React and TypeScript, showcasing API integration, pagination, persistent caching, and production-ready UI states.
+A production-style React app focused on real UI states and data handling.
 
 **Highlights**
-- GitHub REST API integration
-- Repository browsing with pagination
+- GitHub API integration
+- Pagination + caching
 - Loading, empty, and error states
-- Persistent cached search experience
-
----
-
-### Frontend Portfolio
-My personal portfolio focused on accessible UI, production-minded React development, and frontend project presentation.
-
-👉 [View Portfolio](https://www.dannymckinney.dev)
+- Clean, resilient UI
 
 ---
 
 ## 📚 What I'm Working On
 
-- Strengthening frontend fundamentals through hands-on builds
-- Expanding portfolio projects that reflect real enterprise UI patterns
-- Going deeper on accessibility, UI architecture, and production-ready React workflows
+- Building systems, not just components
+- Deepening accessibility and frontend architecture
+- Creating portfolio work that reflects real product workflows
 
 ---
 
